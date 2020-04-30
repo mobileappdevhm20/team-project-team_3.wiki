@@ -1,1 +1,0 @@
-![Storyboard](https://github.com/mobileappdevhm20/team-project-team_3/raw/develop/docs/recipefinder.png "Storyboard")
