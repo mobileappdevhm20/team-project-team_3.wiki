@@ -6,6 +6,7 @@
 * Codystyle and general structure was often ignored.
 * Time management was kind of chaotic.
 * Misunderstanding in the work distribution.
+* Only few tests because of missing time.
 # What can we do about it?
 * Use the mockup for direct comparison.
 * Use Kotlin Coding Conventions.
