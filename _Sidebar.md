@@ -6,4 +6,4 @@
   * [2020-05-25](https://github.com/mobileappdevhm20/team-project-team_3/wiki/Meeting-2020-05-25)
   * [2020-05-29](https://github.com/mobileappdevhm20/team-project-team_3/wiki/Meeting-2020-05-29)
 * Sprint2
- * [Presentation](https://github.com/mobileappdevhm20/team-project-team_3/wiki/sprint2-presentation)
+  * [Presentation](https://github.com/mobileappdevhm20/team-project-team_3/wiki/sprint2-presentation)
