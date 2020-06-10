@@ -6,7 +6,7 @@ The steps will be recorded that you do on the emulator. You can add a validation
 When you are done.  You can build the APKS
 Build -> Build Bundle(s)/Apk(s) -> Apk(s)
 
-Download the App-Apk
+Download the App-Apk from [Github](https://github.com/mobileappdevhm20/team-project-team_3/releases)
 
 ![image](https://user-images.githubusercontent.com/11695964/84302808-369cbc00-ab56-11ea-8750-25c388652f0b.png)
 
