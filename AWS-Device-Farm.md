@@ -1,1 +1,36 @@
-a
+
+![Expresso](https://user-images.githubusercontent.com/11695964/84300541-ba54a980-ab52-11ea-9281-7d09cd6ecf18.PNG)
+Run -> Record Expresso test
+The steps will be recorded that you do on the emulator. You can add a validation.
+
+When you are done.  You can build the APKS
+Build -> Build Bundle(s)/Apk(s) -> Apk(s)
+
+Download the App-Apk
+
+![image](https://user-images.githubusercontent.com/11695964/84302808-369cbc00-ab56-11ea-8750-25c388652f0b.png)
+
+Login to AWS:
+[instuction](https://moodle.hm.edu/mod/page/view.php?id=470536)
+
+Search for Device Farm
+
+Select team3
+
+Create new run
+
+Upload the Apk from Github or select a recent upload
+
+Next Step
+
+Select Test `Instrumentation`
+
+Upload team-project-team_3\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk
+
+
+3 x Next Step and Start Test
+
+The tests will be run. It will be take a few minutes.
+
+
+
