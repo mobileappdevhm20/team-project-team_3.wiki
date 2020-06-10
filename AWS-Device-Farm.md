@@ -31,4 +31,6 @@ Upload team-project-team_3\app\build\outputs\apk\androidTest\debug\app-debug-and
 The tests will be run. It will be take a few minutes.
 
 
+https://github.com/aws-samples/aws-device-farm-sample-app-for-android
+
 
