@@ -5,4 +5,4 @@ You don't know what to cook and have no time? Recify provides YOU with the best 
 ### Prototype
 [Recify App Prototype](https://www.figma.com/proto/6evHuOysZnhX9llKyLIDB6/Recify?node-id=1%3A8&scaling=scale-down)
 ### Sprint 2 - Presentation
-[Presentation](https://docs.google.com/presentation/d/1J1FMQb8dLY3UUmCycBY6zfTF4ZKT6R_gjU5TsndktBA)/edit?usp=sharing
+[Presentation](https://docs.google.com/presentation/d/1J1FMQb8dLY3UUmCycBY6zfTF4ZKT6R_gjU5TsndktBA/edit?usp=sharing)
