@@ -35,3 +35,6 @@ https://github.com/aws-samples/aws-device-farm-sample-app-for-android
 
 https://www.youtube.com/watch?v=O11nhUm8MKo
 
+# Review
+
+I think AWS-Device farm is a very interesting platform for professional use. It is very easy to use. The GUI is self-explaining. You need some time to read the documentation of the test-frameworks appium and expresso. I think our project is too small to use the tool. You need a pipeline integration because it is very time consuming to compile the tests and code and upload it to AWS.
